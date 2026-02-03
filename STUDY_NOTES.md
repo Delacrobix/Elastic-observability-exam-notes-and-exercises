@@ -104,7 +104,7 @@ heartbeat.scheduler:
 
 ### Elastic Agent
 
-Can be installed using an enrollment token on console. The commands can be found when you add an integration and there is no agent enrolled yet.
+Can be installed using an enrollment token on console. The commands can be found when you add an integration and there is no agent enrolled yet. Also can be added using Fleet.
 
 ```
 TODO: Example

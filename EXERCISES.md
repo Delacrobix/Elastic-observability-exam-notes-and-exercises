@@ -4,9 +4,9 @@
 
 Install the Docker integration to collect metrics only from the containers running on the host machine and meet the following requirements:
 
-- Name the integration as docker.
-- Add the integration to the agent policy named Practice Exam.
-- If the Practice Exam policy does not exist also meet the following requirements:
+- Name the integration as `docker`.
+- Add the integration to the agent policy named `Practice Exam`.
+- If the `Practice Exam` policy does not exist also meet the following requirements:
   - Install the Elastic Agent in your host.
   - Use the default enrollment token to enroll the agent.
   - Use `--certificate-authorities=/home/elastic/ca/ca.crt` for setting the path to the certificate authorities at the end, so the agent can communicate with Elasticsearch and Kibana.
@@ -15,9 +15,9 @@ Install the Docker integration to collect metrics only from the containers runni
 
 Install the MySQL integration to collect logs and metrics from the MySQL server running on the host machine and meet the following requirements:
 
-- Name the integration as mysql.
+- Name the integration as `mysql`.
 
-- Set root and petclinic as the username and password for collecting metrics from the MySQL host.
+- Set `root` and `petclinic` as the username and password for collecting metrics from the MySQL host.
 - Add the integration to the agent policy named Practice Exam.
 - If the Practice Exam policy does not exist also meet the following requirements:
   - Install the Elastic Agent in your host.
@@ -58,6 +58,12 @@ Create a dashboard that meets the following requirements:
 - Add the Memory Usage visualization from system metrics.
 - Add the System Load visualization from system metrics.
 - Add the Network Traffic (Bytes) visualization from system metrics.
+- Save the dashboard as `Practice Exam Metrics`.
+
+![alt text](image.png)
+
+**TIP:** You can find the visualizations in the `[Metrics System] Host overview`
+dashboard.
 
 ## Exercise 7 
 
@@ -92,11 +98,11 @@ Use the User Experience app to answer the following questions about the 95th per
 
 ## Exercise 10 
 
-Install the Custom Logs integration to collect logs from /var/1og/kern.1og and meet the following requirements:
+Install the Custom Logs integration to collect logs from `/var/1og/kern.1og` and meet the following requirements:
 
-- Name the integration as kernel-log.
-- Use kernel as the dataset name.
-- Define a pipeline named kernel_logs_pipeline to parse any message field in the following format:
+- Name the integration as `kernel-log`.
+- Use `kernel` as the dataset name.
+- Define a pipeline named `kernel_logs_pipeline` to parse any message field in the following format:
 
 ```
 Aug 30 20:07:17 ip-172-31-39-31 kernel: [ 4978.629546] TCP:
@@ -205,3 +211,19 @@ The output should be similar to the one as follows:
   - Install the Elastic Agent in your host.
   - Use the default enrollment token to enroll the agent.
   - Use `--certificate-authorities=/home/elastic/ca/ca.crt` for setting the path to the certificate authorities at the end, so the agent can communicate with Elasticsearch and Kibana.
+
+# Others exercises
+
+## Exercise 11
+
+Configure the `checkoutservice` server so that its system metrics are being collected and shipped to the `elasticsearch` instance.
+
+## Exercise 12
+
+- What is the average number of requests per minute being handled by the `shippingService` process?
+- Which transaction of the shippingService has the largest impact?
+
+## Exercise 13
+
+The `recommendationservice` server has a Python application running on it that provides product recommendations for the Hipster
+Shop. The Python process is sending log events to `/home/elastic/logs/recommendationservice.log`. Configure `recommendationservice` so that these log events are being sent to the Elasticsearch instance running on `elasticsearch`.
