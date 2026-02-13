@@ -137,6 +137,7 @@ It is used for load balancing, reverse proxy, and web server.
 - `Observability > Logs > Anomalies` Allows you to create machine learning jobs to detect anomalies in log data.
 - `Observability > Logs > Categories` TODO: pending
 - `Observability > User Experience` TODO: pending
+- Grok patterns can be found using Kibana dev tools console executing `GET _ingest/processor/grok` 
 
 
 ### Logs
@@ -163,3 +164,7 @@ Metrics focus on a periodic measurement of a system. They provide quantitative d
 
 - Metrics are only taken from your machine, if you have a docker container running and you want to have metrics from it, you need to install the Docker integration `management > Integrations`
 - Metrics can be found in discover view.
+
+## Resource links
+
+- [Youtube playlist by Mohamed Saidani explaining the main concepts of Elastic Observability](https://www.youtube.com/playlist?list=PLt2o5FfmWylFrgWlEBhO3OYOfo_N_pPEA)

@@ -60,7 +60,7 @@ Create a dashboard that meets the following requirements:
 - Add the Network Traffic (Bytes) visualization from system metrics.
 - Save the dashboard as `Practice Exam Metrics`.
 
-![alt text](image.png)
+![alt text](/assets/image.png)
 
 **TIP:** You can find the visualizations in the `[Metrics System] Host overview`
 dashboard.
@@ -102,7 +102,7 @@ Install the Custom Logs integration to collect logs from `/var/1og/kern.1og` and
 
 - Name the integration as `kernel-log`.
 - Use `kernel` as the dataset name.
-- Define a pipeline named `kernel_logs_pipeline` to parse any message field in the following format:
+- Define a pipeline named `kernel_logs_pipeline` to parse any `message` field in the following format:
 
 ```
 Aug 30 20:07:17 ip-172-31-39-31 kernel: [ 4978.629546] TCP:
